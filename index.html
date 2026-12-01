@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de Adviento ♡</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="page">
+
+        <header class="header">
+            <div class="decoration">✦</div>
+            <p class="eyebrow">DICIEMBRE 2026</p>
+            <h1>Calendario de Adviento ♡</h1>
+            <p class="subtitle">Cada dia esh una sorpresha...</p>
+            <p class="status" id="status"></p>
+        </header>
+
+        <section class="calendar">
+            <div class="days-grid" id="daysGrid"></div>
+        </section>
+
+        <footer class="footer">
+            <span>♡</span>
+            <p>¡Feliz Navidad!</p>
+            <span>♡</span>
+        </footer>
+
+    </main>
+
+    <!-- VENTANA DE SORPRESAS -->
+    <div class="modal hidden" id="surpriseModal">
+
+        <div class="modal-card">
+
+            <button class="close-button" id="closeModal">×</button>
+
+            <p class="modal-day" id="modalDay">DÍA 1</p>
+
+            <div class="modal-content" id="modalContent"></div>
+
+            <button class="ok-button" id="okButton">
+                Cerrar ♡
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
